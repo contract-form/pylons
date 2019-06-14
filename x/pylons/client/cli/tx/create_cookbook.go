@@ -42,6 +42,7 @@ func CreateCookbook(cdc *codec.Codec) *cobra.Command {
 			msgCCB.Level = types.Level(lvl)
 			msgCCB.Version = types.SemVer(tmpVersion)
 			msgCCB.SupportEmail = types.Email(tmpEmail)
+			msgCCB.Sender = cliCtx.GetFromAddress()
 
 			err = msgCCB.ValidateBasic()
 			if err != nil {
