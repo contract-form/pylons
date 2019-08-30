@@ -26,7 +26,7 @@ func HandlerMsgDisableRecipe(ctx sdk.Context, keeper keep.Keeper, msg msgs.MsgDi
 	if err2 != nil {
 		return sdk.ErrInternal(err2.Error()).Result()
 	}
-	recipe.Disabled = false
+	recipe.Disabled = true
 
 	err2 = keeper.UpdateRecipe(ctx, msg.RecipeID, recipe)
 	if err2 != nil {
