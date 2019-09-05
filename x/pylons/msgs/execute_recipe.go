@@ -3,22 +3,20 @@ package msgs
 import (
 	"encoding/json"
 
-	"github.com/MikeSofaer/pylons/x/pylons/types"
 	sdk "github.com/cosmos/cosmos-sdk/types"
 )
 
 // MsgExecuteRecipe defines a SetName message
 type MsgExecuteRecipe struct {
 	RecipeID string
-	Inputs   types.InputList
 	Sender   sdk.AccAddress
 }
 
 // NewMsgExecuteRecipe a constructor for ExecuteCookbook msg
-func NewMsgExecuteRecipe(recipeID string, inputs types.InputList, sender sdk.AccAddress) MsgExecuteRecipe {
+func NewMsgExecuteRecipe(recipeID string, sender sdk.AccAddress) MsgExecuteRecipe {
 	return MsgExecuteRecipe{
-		Inputs: inputs,
-		Sender: sender,
+		RecipeID: recipeID,
+		Sender:   sender,
 	}
 }
 
