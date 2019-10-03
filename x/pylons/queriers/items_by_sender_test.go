@@ -45,7 +45,7 @@ func TestQueriersItemsBySender(t *testing.T) {
 		},
 		"error check when not providing sender": {
 			path:    []string{},
-			desiredError:  "no cookbook id is provided in path",
+			desiredError:  "no sender is provided in path",
 			desiredLength: 0,
 			showError:     true,
 		},
