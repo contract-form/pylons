@@ -9,7 +9,7 @@ import (
 	"github.com/spf13/cobra"
 )
 
-// GetExecution get an execution by GUID
+// GetItem get an item by GUID
 func GetItem(queryRoute string, cdc *codec.Codec) *cobra.Command {
 	return &cobra.Command{
 		Use:   "get_item <id>",
