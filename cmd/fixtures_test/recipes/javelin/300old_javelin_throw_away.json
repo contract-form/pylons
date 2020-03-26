@@ -8,6 +8,10 @@
     "Outputs": [
         {
             "Result": [],
+            "Weight": "-11"
+        },
+        {
+            "Result": [],
             "Weight": "1"
         }
     ],
