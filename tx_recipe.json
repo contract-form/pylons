@@ -5,7 +5,7 @@
       {
         "type": "pylons/CreateRecipe",
         "value": {
-          "ID": "LOUD-hunt-rabbits-with-no-weapon-recipe-v0.1.0-1579053457",
+          "RecipeID": "LOUD-hunt-rabbits-with-no-weapon-recipe-v0.1.0-1579053457",
           "CoinInputs": [],
           "ItemInputs": [],
           "Entries": {
@@ -26,9 +26,9 @@
             }
           ],
           "ExtraInfo": "",
-          "Sender": "eugen",
+          "Sender": "cosmos13p8890funv54hflk82ju0zv47tspglpk373453",
           "Name": "LOUD's hunt rabbits without sword recipe",
-          "CookbookName": "Legend of Undead Dragon",
+          "CookbookID": "LOUD-v0.1.0-1579053457",
           "Description": "this recipe is used to hunt rabbits without sword.",
           "BlockInterval": "0"
         }
@@ -38,15 +38,7 @@
       "amount": [],
       "gas": "200000"
     },
-    "signatures": [
-      {
-        "pub_key": {
-          "type": "tendermint/PubKeySecp256k1",
-          "value": "Ag04VJhm30Hnb4eDkySI5rqD9ajZWjlyYR5ERI21y41d"
-        },
-        "signature": "Vhj9ZLnLHl3D6Zze89cCwsVysK2rPwkQpaomcfoxDfJYbCWDrkxv1RmZEgRo+VQ2frPsSaTJvHW8xIFiLlusSA=="
-      }
-    ],
+    "signatures": null,
     "memo": ""
   }
 }

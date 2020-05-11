@@ -5,12 +5,12 @@
       {
         "type": "pylons/CreateCookbook",
         "value": {
-          "ID": "LOUD-v0.1.0-1579053457",
+          "CookbookID": "LOUD-v0.1.0-1579053457",
           "Name": "Legend of Undead Dragon",
           "Description": "This is prototype game built to run on pylons eco system.",
           "Developer": "Pylons/LOUD Team",
           "Level": "0",
-          "Sender": "eugen",
+          "Sender": "cosmos13p8890funv54hflk82ju0zv47tspglpk373453",
           "SupportEmail": "stalepresh121@outlook.com",
           "Version": "1.0.0",
           "CostPerBlock": "50"
@@ -21,15 +21,7 @@
       "amount": [],
       "gas": "200000"
     },
-    "signatures": [
-      {
-        "pub_key": {
-          "type": "tendermint/PubKeySecp256k1",
-          "value": "Ag04VJhm30Hnb4eDkySI5rqD9ajZWjlyYR5ERI21y41d"
-        },
-        "signature": "Vhj9ZLnLHl3D6Zze89cCwsVysK2rPwkQpaomcfoxDfJYbCWDrkxv1RmZEgRo+VQ2frPsSaTJvHW8xIFiLlusSA=="
-      }
-    ],
+    "signatures": null,
     "memo": ""
   }
 }
