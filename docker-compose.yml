@@ -1,7 +1,7 @@
 version: '3'
 services:
-  pylonsdm1node0:
-    container_name: pylonsdm1node0
+  pylonstestnode0:
+    container_name: pylonstestnode0
     build:
       context: .
       dockerfile: Dockerfile3n
@@ -11,12 +11,12 @@ services:
     ports:
       - "26656-26657:26656-26657"
     volumes:
-      - ./build:/build:Z
+      - ./testnet:/build:Z
     networks:
-      localnet:
+      testnet:
         ipv4_address: 192.168.10.2
-  pylonsdm1node1:
-    container_name: pylonsdm1node1
+  pylonstestnode1:
+    container_name: pylonstestnode1
     build:
       context: .
       dockerfile: Dockerfile3n
@@ -26,12 +26,12 @@ services:
     ports:
       - "26659-26660:26656-26657"
     volumes:
-      - ./build:/build:Z
+      - ./testnet:/build:Z
     networks:
-      localnet:
+      testnet:
         ipv4_address: 192.168.10.3
-  pylonsdm1node2:
-    container_name: pylonsdm1node2
+  pylonstestnode2:
+    container_name: pylonstestnode2
     build:
       context: .
       dockerfile: Dockerfile3n
@@ -41,12 +41,12 @@ services:
     ports:
       - "26661-26662:26656-26657"
     volumes:
-      - ./build:/build:Z
+      - ./testnet:/build:Z
     networks:
-      localnet:
+      testnet:
         ipv4_address: 192.168.10.4
 networks:
-  localnet:
+  testnet:
     driver: bridge
     ipam:
       driver: default
