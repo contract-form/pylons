@@ -64,6 +64,7 @@ func GetPylonsTxBuilder(cdc *codec.Codec, cliCtx context.CLIContext, storeName s
 	}
 }
 
+// GetPrivateKeyFromHex get private key from hex
 func GetPrivateKeyFromHex(hexKey string) (*crypto.PrivKeySecp256k1, error) {
 	hexPrivKey := hexKey
 	privKeyBytes, err := hex.DecodeString(hexPrivKey)
