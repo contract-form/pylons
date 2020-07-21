@@ -8,6 +8,7 @@ import (
 	"encoding/hex"
 
 	"github.com/Pylons-tech/pylons/x/pylons/msgs"
+	"github.com/Pylons-tech/pylons/x/pylons/types"
 	"github.com/cosmos/cosmos-sdk/client/context"
 	"github.com/cosmos/cosmos-sdk/codec"
 	sdk "github.com/cosmos/cosmos-sdk/types"
@@ -36,12 +37,7 @@ func GetPylonsTxBuilder(cdc *codec.Codec, cliCtx context.CLIContext, storeName s
 			return
 		}
 
-		msg := msgs.NewMsgGetPylons(
-			"your.product.id",
-			"your.purchase.token",
-			"your.receipt.data",
-			"your.puchase.signature",
-			addr)
+		msg := msgs.NewMsgGetPylons(types.NewPylon(500), addr)
 
 		// sigs := []auth.StdSignature{{}}
 
