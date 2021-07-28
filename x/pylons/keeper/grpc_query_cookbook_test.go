@@ -23,17 +23,17 @@ func TestCookbookQuerySingle(t *testing.T) {
 	}{
 		{
 			desc:     "First",
-			request:  &types.QueryGetCookbookRequest{Index: msgs[0].Index},
+			request:  &types.QueryGetCookbookRequest{ID: msgs[0].ID},
 			response: &types.QueryGetCookbookResponse{Cookbook: &msgs[0]},
 		},
 		{
 			desc:     "Second",
-			request:  &types.QueryGetCookbookRequest{Index: msgs[1].Index},
+			request:  &types.QueryGetCookbookRequest{ID: msgs[1].ID},
 			response: &types.QueryGetCookbookResponse{Cookbook: &msgs[1]},
 		},
 		{
 			desc:    "KeyNotFound",
-			request: &types.QueryGetCookbookRequest{Index: "missing"},
+			request: &types.QueryGetCookbookRequest{ID: "missing"},
 			err:     status.Error(codes.InvalidArgument, "not found"),
 		},
 		{
