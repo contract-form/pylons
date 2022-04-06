@@ -38,4 +38,3 @@ client:
 faucet:
   name: bob
   coins: [ "10000upylon", "10000ubedrock" ]
-
