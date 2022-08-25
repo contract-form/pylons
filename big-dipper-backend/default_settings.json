@@ -93,12 +93,12 @@
       "distribution": false
     },
     "banners": false,
-    "baseURL": "http://wallet.pylons.tech",
+    "baseURL": "https://wallet.pylons.tech",
     "cosmos_sdk": 43
   },
   "remote": {
-    "rpc": "http://127.0.0.1:26657",
-    "api": "http://127.0.0.1:1317"
+    "rpc": "https://rpc.pylons.tech",
+    "api": "https://lcd.pylons.tech"
   },
   "debug": {
     "startTimer": true
