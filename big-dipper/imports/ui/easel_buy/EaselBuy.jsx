@@ -207,21 +207,26 @@ export default class EaselBuy extends Component {
 
   getNFTDimentions = (nftType, data) => {
     if (
-      nftType?.toLowerCase() === "image" ||
-      nftType?.toLowerCase() === "video"
+      nftType?.toLowerCase() === "image" 
     ) {
       return (
         data.longs[1].weightRanges[0].lower +
         " x " +
         data.longs[2].weightRanges[0].lower
       );
-    } else if (nftType?.toLowerCase() === "audio") {
+    } else if (
+      nftType?.toLowerCase() === "audio" ||
+      nftType?.toLowerCase() === "video"
+    ) {
       const millisecondsDuration = data.longs[3].weightRanges[0].lower;
       var minutes = Math.floor(millisecondsDuration / 60000);
       var seconds = ((millisecondsDuration % 60000) / 1000).toFixed(0);
       return minutes + ":" + (seconds < 10 ? "0" : "") + seconds + " min";
-    } else if (nftType?.toLowerCase() === "3d") {
-      return data.strings.find((val) => val.key.toLowerCase() === "size")
+    } else if (
+      nftType?.toLowerCase() === "3d" ||
+      nftType?.toLowerCase() === "pdf"
+    ) {
+      return data.strings.find((val) => val.key === "fileSize")
         ?.value;
     } else {
     }
