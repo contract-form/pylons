@@ -512578,6 +512578,15 @@
           }
         ],
         "distr_epoch_identifier": "day",
+        "payment_processors": [
+          {
+            "coin_denom": "ustripeusd",
+            "pub_key": "JgxPJ/hZe0nZ019iSmL+gIPM/pO8i3s8AsikLjoJAJs=",
+            "processor_percentage": "0.000000000000000000",
+            "validators_percentage": "0.003000000000000000",
+            "name": "Pylons_Inc"
+          }
+        ],
         "engine_version": "0",
         "item_transfer_fee_percentage": "0.100000000000000000",
         "max_transfer_fee": "10000",
