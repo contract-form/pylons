@@ -37,7 +37,7 @@ class ForSaleBottomSheet {
         builder: (context, widget) {
           return Wrap(
             children: const [
-              ForSaleBottomSheetWidget(),
+              _ForSaleBottomSheetWidget(),
             ],
           );
         },
@@ -46,14 +46,14 @@ class ForSaleBottomSheet {
   }
 }
 
-class ForSaleBottomSheetWidget extends StatefulWidget {
-  const ForSaleBottomSheetWidget({Key? key}) : super(key: key);
+class _ForSaleBottomSheetWidget extends StatefulWidget {
+  const _ForSaleBottomSheetWidget({Key? key}) : super(key: key);
 
   @override
-  State<ForSaleBottomSheetWidget> createState() => _ForSaleBottomSheetWidgetState();
+  State<_ForSaleBottomSheetWidget> createState() => _ForSaleBottomSheetWidgetState();
 }
 
-class _ForSaleBottomSheetWidgetState extends State<ForSaleBottomSheetWidget> {
+class _ForSaleBottomSheetWidgetState extends State<_ForSaleBottomSheetWidget> {
   @override
   Widget build(BuildContext context) {
     final ownerViewViewModel = context.watch<OwnerViewViewModel>();
